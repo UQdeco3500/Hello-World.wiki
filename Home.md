@@ -1,5 +1,5 @@
 Welcome to the Hello-World wiki!
-## Design Proposal
+
 Team members: Shuo Zheng, Wenrui Jiang, Boyu Peng, Pinduan Zhou, Wenxin Dong
 
 Team Domain: Better Nutrition Balance
