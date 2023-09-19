@@ -1,7 +1,7 @@
 # H-eating Project
 
-- [UI/UX Research](uiux-research.md)
-- [Interviews](interview.md)
-- [Sketches](sketches.md)
-- [Culture Probes](culture-probes.md)
-- [Low Fidelity Designs](low-fi.md)
+## - [Proposal](Proposal.md)
+## - [Stand-up one](Stand-up one.md)
+## - [Stnad-up Two](Stand-up Two.md)
+## - [Design Process](Design Process.md)
+## - [Ethical Consideration](Ethical Consideration.md)
