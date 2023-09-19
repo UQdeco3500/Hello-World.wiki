@@ -2,9 +2,7 @@ Our group's project was to create a Healthy Living Nutrition app that provides p
 
 
 
-- [survey]
 
-- [Interview]
 
 Low-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=0%3A1&mode=design&t=nP6eRa2bAvGYrOV2-1
 
