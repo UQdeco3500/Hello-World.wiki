@@ -1,7 +1,8 @@
 # H-eating Project
 
 ## - [Proposal](Proposal.md)
-## - [Stand-up one](Stand-up one.md)
-## - [Stnad-up Two](Stand-up Two.md)
+## - [Stand-Up one](Stand-Up one.md)
+## - [Stand-Up Two](Stand-Up Two.md)
 ## - [Design Process](Design Process.md)
-## - [Ethical Consideration](Ethical Consideration.md)
+## - [Ehical Consideration](Ethical Consideration.md)
+
