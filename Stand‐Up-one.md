@@ -1,0 +1,1 @@
+In this Step, We finished the background research, interviews, surveys, low-fi prototype design and fundamental high-fi design
