@@ -6,6 +6,18 @@ First, we investigated the relevant users' views related to healthy eating in th
 [H-Eating-Survey report.pdf](https://github.com/UQdeco3500/Hello-World/files/12667421/H-Eating-Survey.report.pdf)
 
 ### 2.Interview
+2.1 Interview Question
+1. are you a local or international student?
+2. do you think you eat a healthy diet? Why? 3.
+3. How do you usually eat? For example, do you cook for yourself or eat at restaurants?
+4 How do you get the above information? For example, how do you know about nearby restaurants or where to buy cooking ingredients?
+5. are you in the habit of buying fruits and vegetables in the neighborhood?
+6. are you willing to share your eating habits with your friends?
+7. if your friends are sharing good or bad restaurants, would you like to join the discussion? Why? 8.
+8. are you willing to try new types of food? Why? 9.
+9. do you think dining with friends is fun?
+
+
 After conducting a thorough background research, our team proceeded with a series of interviews to further understand the subject.
 
 **Background Research:** Our initial research provided insights into the dietary habits and preferences of students. This served as a foundation for our interviews.
