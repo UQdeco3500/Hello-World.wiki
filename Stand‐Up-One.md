@@ -29,8 +29,9 @@ All interviews have been successfully completed.
 
 ## Implications for Design
 1. We can understand the user's interests, to help users to match the relevant dietary community, when the user has a strong dietary health and community matching needs, this application can be very good for the user to provide this function service
-2. use the user's real-time geographic location, to let the user know the nearby users, the user can choose to establish contact with these people friends
-Drawing from the data, our design should encourage users to share their food experiences and even organize dinner parties. This not only fosters communication but also aids international students in acclimating faster. For local students, such interactions present opportunities to connect with peers from varied backgrounds and delve into diverse food cultures.
+2. use the user's real-time geographic location, to let the user know the nearby users, the user can choose to establish contact with these people friends.
+
+In summary, our design should encourage users to share their food experiences and even organize dinner parties. This not only fosters communication but also aids international students in acclimating faster. For local students, such interactions present opportunities to connect with peers from varied backgrounds and delve into diverse food cultures.
 
 
 ## Prototype
