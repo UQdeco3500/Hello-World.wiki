@@ -1,7 +1,8 @@
 Our group's project was to create a Healthy Living Nutrition app that provides pairing functionality, social interaction and personalized recommendations to help users improve their eating habits and lifestyle. Groups will also be enabled for online communication and recipe sharing. Users can create their own dietary interest groups and communicate online or participate in cooking together activities offline. A personalized recommendation function is also in the planning, we will enable reminders at restaurants and recommend healthy restaurants based on user's preference, which requires a combination of geographic location and restaurant data.
 
 ## Survey
-[interview results.docx](https://github.com/UQdeco3500/Hello-World/files/12667417/interview.results.docx)
+[H-Eating-Survey report.pdf](https://github.com/UQdeco3500/Hello-World/files/12667421/H-Eating-Survey.report.pdf)
+
 
 ## Interview
 After conducting a thorough background research, our team proceeded with a series of interviews to further understand the subject.
