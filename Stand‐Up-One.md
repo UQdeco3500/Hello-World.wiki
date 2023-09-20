@@ -5,6 +5,20 @@ Our group's project was to create a Healthy Living Nutrition app that provides p
 First, we investigated the relevant users' views related to healthy eating in the community and their own eating habits through a questionnaire survey. The results of the data are as follows:
 [H-Eating-Survey report.pdf](https://github.com/UQdeco3500/Hello-World/files/12667421/H-Eating-Survey.report.pdf)
 
+The above data allows us to make several key findings:
+
+The 18-25 year olds are the most prominent survey participants and most of them are students.
+Most of them prefer to cook by themselves or order takeout or go to restaurants rather than choosing convenience stores. This may be because they pay more attention to the quality and taste of food.
+Most shopped 2-4 times a week, which may reflect the pace and lifestyle of young people.
+When choosing ingredients or eating out, about 42.22% would pay attention to the health grade of the food.
+When choosing a restaurant, recommendations from friends and family are the most important factors to consider.
+Regarding the feeling of loneliness caused by dining alone, a certain percentage of people indicated that they felt this way, which may mean that there is a gap in socialization needs.
+Participants' choice of social activities, common interests and topics were the most important attraction.
+A majority of respondents expressed a desire for new socialization opportunities.
+For a dietary social app, the most desired features for users were dietary socialization and alerts about nearby offline events.
+Social media has an impact on most people's dietary choices.
+Overall, this data provides insights into our target audience that can help provide them with more appropriate and targeted services and products.
+
 ### 2.Interview
 2.1 Interview Question
 1. are you a local or international student?
