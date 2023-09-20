@@ -20,6 +20,7 @@ First, we investigated the relevant users' views related to healthy eating in th
 
 After conducting a thorough background research, our team proceeded with a series of interviews to further understand the subject.
 **Background Research:** Our initial research provided insights into the dietary habits and preferences of students. This served as a foundation for our interviews.
+
 2.2 **Interview Process:** A total of 15 interviews were conducted by the group members. Throughout the process, we ensured the privacy and rights of the interviewees were upheld.
 
 2.3 **Key Findings:**
