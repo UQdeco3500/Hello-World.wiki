@@ -18,9 +18,6 @@ After conducting a thorough background research, our team proceeded with a serie
 12 students utilize online platforms, apps, and community recommendations for discovering restaurants and grocery stores.
 All participants cherish sharing their culinary experiences and perceive dining with friends as a communal and bonding activity.
 13 students exhibit openness towards trying new cuisines as a means to immerse themselves in different cultures.
-
-### Implications for Design
-Drawing from the data, our design should encourage users to share their food experiences and even organize dinner parties. This not only fosters communication but also aids international students in acclimating faster. For local students, such interactions present opportunities to connect with peers from varied backgrounds and delve into diverse food cultures.
 **Participant Demographics:**
 
 All participants are students, with ages spanning from 19 to 25.
@@ -28,6 +25,10 @@ Gender distribution includes 9 males and 6 females.
 All interviews have been successfully completed.
 
 [interview results.docx](https://github.com/UQdeco3500/Hello-World/files/12667362/interview.results.docx)
+
+## Implications for Design
+Drawing from the data, our design should encourage users to share their food experiences and even organize dinner parties. This not only fosters communication but also aids international students in acclimating faster. For local students, such interactions present opportunities to connect with peers from varied backgrounds and delve into diverse food cultures.
+
 
 ## Prototype
 
