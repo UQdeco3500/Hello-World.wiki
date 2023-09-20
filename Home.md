@@ -6,7 +6,8 @@ Team Domain: Better Nutrition Balance
 
 ## Design Proposal 
 ### Slides
-https://docs.google.com/presentation/d/19PF0YKcmplRt3Ouk9D7qDODOvsaowJ55/edit?usp=drive_link&ouid=114096202470275325421&rtpof=true&sd=true
+[HelloWorld_DesignProposal 下午2.24.00.pptx](https://github.com/UQdeco3500/Hello-World/files/12678091/HelloWorld_DesignProposal.2.24.00.pptx)
+
 
 ### Our Feedback on the Design Proposal
 1. We plan to continue to develop the user-making friends feature, which matches users according to the overlap of their frequently used ingredients, in order to make friends. Groups will also be enabled for online communication and recipe sharing. 
