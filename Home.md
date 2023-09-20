@@ -9,7 +9,9 @@ Team Domain: Better Nutrition Balance
 https://docs.google.com/presentation/d/19PF0YKcmplRt3Ouk9D7qDODOvsaowJ55/edit?usp=drive_link&ouid=114096202470275325421&rtpof=true&sd=true
 ## Stand-Up one
 
+Introduction: 
 Our group's project was to create a Healthy Living Nutrition app that provides pairing functionality, social interaction and personalized recommendations to help users improve their eating habits and lifestyle. Groups will also be enabled for online communication and recipe sharing. Users can create their own dietary interest groups and communicate online or participate in cooking together activities offline. Personalized recommendation function is also in the planning, we will enable reminders at restaurants and recommend healthy restaurants based on user's preference, which requires a combination of geographic location and restaurant data.
+More detailed documentation of the work at the following link:
 
 [Stand Up One](https://github.com/UQdeco3500/Hello-World/wiki/Stand%E2%80%90Up-One)
 ## Stand-Up Two
