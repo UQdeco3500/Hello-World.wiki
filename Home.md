@@ -20,3 +20,5 @@ https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=1
 ## Design Process
 ## Ethical Consideration
 
+1. Data Privacy and Security: User health data and geolocation information should be collected and stored in a way that ensures data privacy and security. The design team should take the necessary steps to protect user data, including enhanced data encryption, secure storage, and access control.
+2. User Right to Know: A clear privacy policy and user agreement should be provided so that users understand the scope and purpose of data use.
