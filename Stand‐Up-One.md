@@ -18,8 +18,8 @@ After conducting a thorough background research, our team proceeded with a serie
 12 students utilize online platforms, apps, and community recommendations for discovering restaurants and grocery stores.
 All participants cherish sharing their culinary experiences and perceive dining with friends as a communal and bonding activity.
 13 students exhibit openness towards trying new cuisines as a means to immerse themselves in different cultures.
-Implications for Design:
 
+### Implications for Design
 Drawing from the data, our design should encourage users to share their food experiences and even organize dinner parties. This not only fosters communication but also aids international students in acclimating faster. For local students, such interactions present opportunities to connect with peers from varied backgrounds and delve into diverse food cultures.
 **Participant Demographics:**
 
