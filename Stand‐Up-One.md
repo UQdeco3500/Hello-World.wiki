@@ -32,6 +32,16 @@ Drawing from the data, our design should encourage users to share their food exp
 
 ## Prototype
 
-Low-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=0%3A1&mode=design&t=nP6eRa2bAvGYrOV2-1
 
-High-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=101%3A2&mode=design&t=nP6eRa2bAvGYrOV2-1
+Low-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=0%3A1&mode=design&t=nP6eRa2bAvGYrOV2-1
+![截屏2023-09-20 下午8 44 01](https://github.com/UQdeco3500/Hello-World/assets/143379448/179c8b6e-f67c-49a5-9f40-e94ec0a8d887)
+
+
+High-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?type=design&node-id=101%3A2&mode=
+design&t=nP6eRa2bAvGYrOV2-1
+![截屏2023-09-20 下午8 45 16](https://github.com/UQdeco3500/Hello-World/assets/143379448/2276caa0-0bb6-439d-8847-e1d4b1a55af2)
+
+![截屏2023-09-20 下午8 45 26](https://github.com/UQdeco3500/Hello-World/assets/143379448/ee61b32f-5d60-4710-b0d2-207bd438fa78)
+
+![截屏2023-09-20 下午8 45 35](https://github.com/UQdeco3500/Hello-World/assets/143379448/0ab4d6b3-dedf-497d-97ef-6e5ae0d93313)
+
