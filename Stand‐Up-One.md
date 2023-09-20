@@ -44,3 +44,8 @@ High-fi Prototype https://www.figma.com/file/ylVk1ckAo1ZG243WJYP2B0/DECO3500?typ
 
 ![截屏2023-09-20 下午8 45 35](https://github.com/UQdeco3500/Hello-World/assets/143379448/0ab4d6b3-dedf-497d-97ef-6e5ae0d93313)
 
+## Future Plan
+We plan to refine the matching feature and recommended restaurant feature in the community in the future.
+1. Improve the friend recommendation system based on the overlap of users' interests.
+2. improve the matching function according to the degree of association between the user and the community.
+3. Labeling of healthy diets in restaurants and diets that may involve high calorie content, to help users identify healthy foods.
