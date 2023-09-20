@@ -19,12 +19,10 @@ First, we investigated the relevant users' views related to healthy eating in th
 
 
 After conducting a thorough background research, our team proceeded with a series of interviews to further understand the subject.
-
 **Background Research:** Our initial research provided insights into the dietary habits and preferences of students. This served as a foundation for our interviews.
+2.2 **Interview Process:** A total of 15 interviews were conducted by the group members. Throughout the process, we ensured the privacy and rights of the interviewees were upheld.
 
-**Interview Process:** A total of 15 interviews were conducted by the group members. Throughout the process, we ensured the privacy and rights of the interviewees were upheld.
-
-**Key Findings:**
+2.3 **Key Findings:**
 
 12 students have a preference for balanced, home-cooked meals with an emphasis on vegetables and lean proteins. Their dietary habits are diverse, with some giving priority to health.
 11 students frequently engage in home cooking.
