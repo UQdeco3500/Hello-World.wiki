@@ -2,6 +2,7 @@ Our group's project was to create a Healthy Living Nutrition app that provides p
 
 ## User Research Methods
 ### 1.Survey
+First, we investigated the relevant users' views related to healthy eating in the community and their own eating habits through a questionnaire survey. The results of the data are as follows:
 [H-Eating-Survey report.pdf](https://github.com/UQdeco3500/Hello-World/files/12667421/H-Eating-Survey.report.pdf)
 
 ### 2.Interview
