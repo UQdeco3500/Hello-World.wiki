@@ -8,6 +8,7 @@ During the mid-term vacation, I interviewed six target users and organized the c
 ![a07ec8a1658064ebc12273264149b9f](https://github.com/UQdeco3500/Hello-World/assets/144200557/94e40c56-0b9f-42ad-af4f-004580c85e05)
 ![d2f5092ccadac4c080e25a19a98e833](https://github.com/UQdeco3500/Hello-World/assets/144200557/afe69c31-c44b-4990-af39-697e25be76be)
 ![e7ef84872ae99ebfe6e14d5a81018ec](https://github.com/UQdeco3500/Hello-World/assets/144200557/730d9d61-ac6e-4ea9-b25a-d155d03519aa)
+[interview_3500.pdf](https://github.com/UQdeco3500/Hello-World/files/12799504/interview_3500.pdf)
 
 
 
