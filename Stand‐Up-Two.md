@@ -52,3 +52,6 @@ Below are all the interview transcripts I compiled. In order to protect the priv
 Users face dietary challenges, necessitating quick, healthy recipes and nutritional education. Personalized dining recommendations, considering individual tastes and locations, are crucial. The emphasis on social sharing, community interaction, and selective sharing mechanisms highlights opportunities for platforms fostering community through shared dining experiences. There's a need for platforms supporting social dining and networking, robust profile matching, and events promoting socialization. Interest in food exploration suggests demand for features encouraging informed, cautious culinary discovery, responding effectively to diverse student dietary needs and promoting healthier habits, community engagement, and social connections through food.
 
 [Interview Results-Wenrui Jiang.pdf](https://github.com/UQdeco3500/Hello-World/files/12798636/Interview.Results-Wenrui.Jiang.pdf)
+
+[Interview content and potential design opportunities.docx](https://github.com/UQdeco3500/Hello-World/files/12810140/Interview.content.and.potential.design.opportunities.docx)
+
