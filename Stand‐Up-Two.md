@@ -2,6 +2,7 @@ This is the Stand Up Two
 
 # User Research part
 ## Pinduan Zhou
+During the mid-term vacation, I interviewed six target users and organized the collected user data on miro. I informed each interviewer in advance and obtained their consent. It is guaranteed that their personal information and private data will not be used on third-party platforms and will only be used for UQ school project research. Therefore, my arrangement format on miro adopts the method of putting similar answers from users together, and writing out the corresponding insights and design opportunities, so that the entire interview process of the user will not appear. I'll provide their complete transcripts after the screenshots.
 ![4cfb5e03a46852ac3036cd9612c2486](https://github.com/UQdeco3500/Hello-World/assets/144200557/e2988c34-afa3-497e-8ac9-6a38d4703d07)
 ![88b16e7371bc15b0da8dd62868f6720](https://github.com/UQdeco3500/Hello-World/assets/144200557/b6646300-788a-4d5b-90e4-ce50d5e8b37c)
 ![a07ec8a1658064ebc12273264149b9f](https://github.com/UQdeco3500/Hello-World/assets/144200557/94e40c56-0b9f-42ad-af4f-004580c85e05)
