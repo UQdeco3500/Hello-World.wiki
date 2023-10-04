@@ -2,16 +2,16 @@ This is the Stand Up Two
 
 # User Research part
 ## Pinduan Zhou
-During the mid-term vacation, I interviewed six target users and organized the collected user data on miro. I informed each interviewer in advance and obtained their consent. It is guaranteed that their personal information and private data will not be used on third-party platforms and will only be used for UQ school project research. Therefore, my arrangement format on miro adopts the method of putting similar answers from users together, and writing out the corresponding insights and design opportunities, so that the entire interview process of the user will not appear. I'll provide their complete transcripts after the screenshots.
+During the mid-term vacation, I interviewed six target users and organized the collected user data on Miro. I informed each interviewer in advance and obtained their consent. It is guaranteed that their personal information and private data will not be used on third-party platforms and will only be used for UQ school project research. Therefore, my arrangement format on Miro adopts the method of putting similar answers from users together, and writing out the corresponding insights and design opportunities, so that the entire interview process of the user will not appear. I'll provide their complete transcripts after the screenshots.
 ![4cfb5e03a46852ac3036cd9612c2486](https://github.com/UQdeco3500/Hello-World/assets/144200557/e2988c34-afa3-497e-8ac9-6a38d4703d07)
 ![88b16e7371bc15b0da8dd62868f6720](https://github.com/UQdeco3500/Hello-World/assets/144200557/b6646300-788a-4d5b-90e4-ce50d5e8b37c)
 ![a07ec8a1658064ebc12273264149b9f](https://github.com/UQdeco3500/Hello-World/assets/144200557/94e40c56-0b9f-42ad-af4f-004580c85e05)
 ![d2f5092ccadac4c080e25a19a98e833](https://github.com/UQdeco3500/Hello-World/assets/144200557/afe69c31-c44b-4990-af39-697e25be76be)
 ![e7ef84872ae99ebfe6e14d5a81018ec](https://github.com/UQdeco3500/Hello-World/assets/144200557/730d9d61-ac6e-4ea9-b25a-d155d03519aa)
 
-Below are all the interview transcripts I compiled. In order to protect the privacy of users, their names, ages and other data do not appear in them, only the recorded question-and-answer conversations. <br>
+Below are all the interview transcripts I compiled. In order to protect the privacy of users, their names, ages, and other data do not appear in them, only the recorded question-and-answer conversations. <br>
 
-[Interviews_PinduanZhou.pdf](https://github.com/UQdeco3500/Hello-World/files/12799536/Interview_PinduanZhou.pdf)
+[Interview transcripts_PinduanZhou.pdf](https://github.com/UQdeco3500/Hello-World/files/12799536/Interview_PinduanZhou.pdf)
 
 
 
