@@ -63,3 +63,5 @@ Wenrui Jiang: Write working progress such as stand-ups and readme file to Github
 Boyu Peng: Set questionnaire, interview one user and analyse user data, restaurant function for hi-fi prototype, academic research writing, ethical research writing.<br>
 
 Pinduan Zhou: Set interview questions, interview six users and analyse user data, write design process on Github, UI design and restaurant funtion coding for stand-up2.<br>
+
+Wenxin Dong: Create storyboard, write probes, interview three users and analyse user data, (login, sign up and home) page function for hi-fi prototype, design plan for design prosal. 
