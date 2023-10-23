@@ -2,7 +2,7 @@
 
 ## 📌 Introduction
 
-Our group's project was to create a Healthy Living Nutrition app that provides:
+Our group's project was to create a Healthy Eating Nutrition app that provides:
 - 🔗 Pairing functionality
 - 👥 Social interaction
 - 🍱 Personalized recommendations
