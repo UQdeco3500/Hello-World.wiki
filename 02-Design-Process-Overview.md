@@ -22,6 +22,29 @@ Our prototype design aims to solve the problem of nutritional balance and make i
 
 ## Evaluation
 Evaluating the current design is important to the overall project. The evaluation phase is the final evaluation and adjustment of the completed design, including confirmation of future design directions and a summary of the current design approach. At this stage, we will also complete the development of the actual website. During this process, we may also encounter problems with coding technology. We will also be sure to conduct additional user testing as needed.
+In the user evaluation part, Wenrui Jiang designed the tasks of the user test, which includes the important functions of the website involving social & mobile concepts. The tasks are as follows.
+
+1. Find a favourite restaurant and view details
+2. Join the interested food club
+3. Add friends and send messages to them
+4. Get the latest notifications from the home page and go to the details page of the news.
+
+The evidence is as follows.
+![截屏2023-10-23 下午3 19 06](https://github.com/UQdeco3500/Hello-World/assets/143379448/3813ac35-9b93-4f91-b9a4-1a87f7feee7c)
+
+![截屏2023-10-23 下午3 19 20](https://github.com/UQdeco3500/Hello-World/assets/143379448/d7d7b473-aac4-4c45-9119-b7df00525c07)
+
+![截屏2023-10-23 下午3 19 39](https://github.com/UQdeco3500/Hello-World/assets/143379448/a1d2d011-6192-459b-9734-2a56e4aa59d6)
+
+![截屏2023-10-23 下午3 19 55](https://github.com/UQdeco3500/Hello-World/assets/143379448/1d7cadb5-b666-4f71-959d-2f38e17fc385)
+
+From the user evaluation, the conclusion and insights can be found:
+
+1. For some users, it was difficult for them to judge among the many restaurants and clubs, and they had some difficulties in choosing, so they hoped that the features of different restaurants could be emphasised, as well as highlighting the functions of some food communities.
+
+2. Some users suggested that in terms of page design, some of the styles look different, and that some of the text designs could be further unified so that it would be smoother when jumping from one page to another.
+
+3. For some users with unhealthy diets, they prefer to include some introductory language, such as what a healthy diet is and how it can help them, which can help them improve their understanding.
 
 # Team Member Contribution
 During the design process, we work as a team. Everyone has made a lot of contributions. Some parts are completed independently by team members, and some parts are completed collaboratively. We will also meet regularly after class to discuss everyone's progress and integrate it. The following are the respective contributions of the group members.
