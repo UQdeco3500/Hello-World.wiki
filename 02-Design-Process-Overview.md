@@ -27,6 +27,6 @@ Evaluating the current design is important to the overall project. The evaluatio
 During the design process, we work as a team. Everyone has made a lot of contributions. Some parts are completed independently by team members, and some parts are completed collaboratively. We will also meet regularly after class to discuss everyone's progress and integrate it. The following are the respective contributions of the group members.
 
 Shuo Zheng: Find background research, make powerpoint slides for design proposal, interview three users and analyse user data, community function for hi-fi prototype, record video for final trade show.
-Wenrui Jiang: Create and upload working progress such as stand-ups and readme file to Github, observation for research part, low-fi prototype, three persona, interview four users and analyse user data, user evaluation, profile function for hi-fi prototype.
-Boyu Peng: Set questionnaire, interview one user and analyse user data, restaurant function for hi-fi prototype, academic research writing, ethical research writing.
-Pinduan Zhou: Set interview questions, interview six users and analyse user data, create and upload design process to Github, UI design and restaurant funtion coding for stand-up2.
+###Wenrui Jiang: Create and upload working progress such as stand-ups and readme file to Github, observation for research part, low-fi prototype, three persona, interview four users and analyse user data, user evaluation, profile function for hi-fi prototype.
+###Boyu Peng: Set questionnaire, interview one user and analyse user data, restaurant function for hi-fi prototype, academic research writing, ethical research writing.
+###Pinduan Zhou: Set interview questions, interview six users and analyse user data, create and upload design process to Github, UI design and restaurant funtion coding for stand-up2.
