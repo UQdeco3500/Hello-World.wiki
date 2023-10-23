@@ -51,8 +51,8 @@ During the design process, we work as a team. Everyone has made a lot of contrib
 
 Shuo Zheng: Find background research, make powerpoint slides for design proposal, interview three users and analyse user data, community function for hi-fi prototype, record video for final trade show.<br>
 
-Wenrui Jiang: Create and upload working progress such as stand-ups and readme file to Github, observation for research part, low-fi prototype, three persona, interview four users and analyse user data, user evaluation, profile function for hi-fi prototype.<br>
+Wenrui Jiang: Write working progress such as stand-ups and readme file to Github, observation for research part, low-fi prototype, three persona, interview four users and analyse user data, user evaluation, profile function for hi-fi prototype.<br>
 
 Boyu Peng: Set questionnaire, interview one user and analyse user data, restaurant function for hi-fi prototype, academic research writing, ethical research writing.<br>
 
-Pinduan Zhou: Set interview questions, interview six users and analyse user data, create and upload design process to Github, UI design and restaurant funtion coding for stand-up2.<br>
+Pinduan Zhou: Set interview questions, interview six users and analyse user data, write design process on Github, UI design and restaurant funtion coding for stand-up2.<br>
