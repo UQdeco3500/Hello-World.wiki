@@ -63,7 +63,7 @@ Based on the interview results, I create 3 personas:
 [Interview content and potential design opportunities——Wenxin Dong.docx](https://github.com/UQdeco3500/Hello-World/files/12810898/Interview.content.and.potential.design.opportunities.Wenxin.Dong.docx)
 
 ## Shuo Zheng
-# Organize interview feedback and update iterations
+Organize interview feedback and update iterations
 ![WechatIMG571](https://github.com/UQdeco3500/Hello-World/assets/143434118/283c787d-4bfd-4fee-9eaa-029bec2fd7d4)
 
 ## Boyu Peng
