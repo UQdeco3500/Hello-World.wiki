@@ -24,3 +24,4 @@ Our prototype design aims to solve the problem of nutritional balance and make i
 Evaluating the current design is important to the overall project. The evaluation phase is the final evaluation and adjustment of the completed design, including confirmation of future design directions and a summary of the current design approach. At this stage, we will also complete the development of the actual website. During this process, we may also encounter problems with coding technology. We will also be sure to conduct additional user testing as needed.
 
 # Team Member Contribution
+During the design process, we work as a team. Everyone has made a lot of contributions. Some parts are completed independently by team members, and some parts are completed collaboratively. We will also meet regularly after class to discuss everyone's progress and integrate it.
