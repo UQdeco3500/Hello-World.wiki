@@ -16,6 +16,41 @@ Reference
 [4]Teasdale, S. B., Burrows, T. L., Hayes, T., Hsia, C. Y., Watkins, A., Curtis, J., & Ward, P. B. (2020). Dietary intake, food addiction and nutrition knowledge in young people with mental illness. Nutrition & Dietetics, 77(3), 315-322.
 
 # Statistics or Reports
+## Summary of the Market Report:
+
+1. **Inadequate Intake of Fruits and Vegetables:**
+- The graph depicts the prevalence of inadequate fruit and vegetable intake for various age groups from 18 and above during the years 2017-18.
+   - Majority of the age groups have a higher inadequate intake of vegetables as compared to fruits.
+   - The age group 75+ shows the highest inadequate intake for both fruits and vegetables.
+
+2. **Dietary Patterns:**
+- Over 80% of people have dietary patterns that are deficient in vegetables, fruits, and dairy.
+- More than 50% of the population is consuming the recommended amount of total grains and protein foods. However, they fall short when considering specific subgroups within these broad food categories.
+
+3. **Current Intakes (Ages 19 Through 30):**
+- A comparison between recommended food intake ranges and average intakes. 
+   - Most food groups show average intakes within or near the recommended ranges. However, there are still notable discrepancies.
+
+4. **Healthy Eating Index Score:**
+- For the given data, the Healthy Eating Index Score is 56 out of a possible 100.
+
+5. **Added Sugars, Saturated Fat, and Sodium Intake:**
+- Males: 
+   - 62% exceed recommended added sugar intake
+   - 76% exceed saturated fat
+   - 97% exceed sodium limits.
+- Females:
+   - 66% exceed recommended added sugar intake
+   - 71% exceed saturated fat
+   - 84% exceed sodium limits.
+
+6. **Self-Reported Data:**
+- Based on data from the Australian Bureau of Statistics (2017-18 National Health Survey):
+   - Half the people aged 18 and above do not consume the recommended 2 servings of fruit.
+   - Over 90% do not consume the suggested 5-6 servings of vegetables.
+
+Reference: 
+[Poor diet, Poor diet in adults. (2019, July 19). Australian Institute of Health and Welfare.](https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults)
 
 # Primary data
 # Observations
