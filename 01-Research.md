@@ -82,7 +82,7 @@ Some students' eating habits are influenced by their religious beliefs, for exam
 6. Conclusion.
 The dietary choices of international students at UQ largely reflect their cultural background and study habits. The dining areas in the canteen and Central library attract different groups of students, representing the need for quick meals and the need to eat after a long period of study, respectively.
 
-# Probe
+# Probes
 
 ![WechatIMG2238](https://github.com/UQdeco3500/Hello-World/assets/143379448/03943201-2c7c-4dfc-913f-98c007b75aa4)
 
