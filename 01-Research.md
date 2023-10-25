@@ -53,11 +53,10 @@ Reference:
 [Poor diet, Poor diet in adults. (2019, July 19). Australian Institute of Health and Welfare.](https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults)
 
 # Primary data(Interview)
-# Survey on Healthy Eating Habits
 
 - **Data Source**: [H-Eating-Survey report.pdf](#)
 
-## Key Findings
+### Key Findings
 
 - Predominant age group: `18-25` year olds (mostly students).
 - Eating Preferences:
@@ -74,16 +73,11 @@ Reference:
   - Topics
 - High interest in new opportunities for **social interactions**.
 
-# Student Interview on Dietary Habits
-
-## Background Research
-Initial investigations on students' dietary habits and preferences.
-
-## Interview Process
+### Interview Process
 - Total interviews conducted: `15`
 - Privacy and rights of the interviewees were ensured.
 
-## Interview Questions
+### Interview Questions
 
 1. Are you a local or international student?
 2. Do you think you maintain a healthy diet? Why?
@@ -95,7 +89,7 @@ Initial investigations on students' dietary habits and preferences.
 8. Are you open to trying new cuisines?
 9. What are your views on dining with friends?
 
-## Key Findings
+### Key Findings
 
 - `12` students prefer balanced meals focusing on vegetables and proteins.
 - Home cooking is popular, with `11` students frequently cooking.
@@ -103,7 +97,7 @@ Initial investigations on students' dietary habits and preferences.
 - Dining with friends is cherished and seen as a communal activity.
 - `13` students are open to experimenting with new cuisines.
 
-## Participant Demographics
+### Participant Demographics
 - Age range: `19-25`
 - Gender: `9 males`, `6 females`
 - All participants were students.
