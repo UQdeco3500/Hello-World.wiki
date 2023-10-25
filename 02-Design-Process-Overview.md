@@ -67,4 +67,6 @@ Boyu Peng: Set questionnaire, interview one user and analyse user data, restaura
 
 Pinduan Zhou: Set interview questions, interview six users and analyse user data, write design process on Github, UI design and restaurant funtion coding for stand-up2.<br>
 
-Wenxin Dong: Create storyboard, write probes, interview three users and analyse user data, (login, sign up and home) page function for hi-fi prototype, design plan for design prosal. 
+Wenxin Dong: Create storyboard, write probes, interview three users and analyse user data, (login, sign up and home) page function for hi-fi prototype, design plan for design prosal. <br>
+
+For the coding part of the final project, we all do tasks about coding. Wenxin Dong, Boyu Peng and Shuo Zheng they do the UI design coding for the website. Pinduan Zhou and Wenrui Jiang do the function coding(For example, live chat between two accounts, register and login, restaurant recommendation).
