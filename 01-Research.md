@@ -16,7 +16,6 @@ Reference
 [4]Teasdale, S. B., Burrows, T. L., Hayes, T., Hsia, C. Y., Watkins, A., Curtis, J., & Ward, P. B. (2020). Dietary intake, food addiction and nutrition knowledge in young people with mental illness. Nutrition & Dietetics, 77(3), 315-322.
 
 # Statistics or Reports
-## Summary of the Market Report:
 
 1. **Inadequate Intake of Fruits and Vegetables:**
 - The graph depicts the prevalence of inadequate fruit and vegetable intake for various age groups from 18 and above during the years 2017-18.
