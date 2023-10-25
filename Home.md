@@ -25,7 +25,7 @@ More detailed documentation of the work at the following link:
 [Stand Up One](https://github.com/UQdeco3500/Hello-World/wiki/Stand%E2%80%90Up-One)
 ## Stand-Up Two
 
-[Stand Up Two]https://github.com/UQdeco3500/Hello-World/wiki/05-Stand%E2%80%90Up-Two
+[Stand Up Two](https://github.com/UQdeco3500/Hello-World/wiki/05-Stand%E2%80%90Up-Two)
 
 ## Ethical Consideration
 
