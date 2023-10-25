@@ -52,7 +52,63 @@ Reference
 Reference: 
 [Poor diet, Poor diet in adults. (2019, July 19). Australian Institute of Health and Welfare.](https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults)
 
-# Primary data
+# Primary data(Interview)
+# Survey on Healthy Eating Habits
+
+- **Data Source**: [H-Eating-Survey report.pdf](#)
+
+## Key Findings
+
+- Predominant age group: `18-25` year olds (mostly students).
+- Eating Preferences:
+  - Self-cooking
+  - Takeouts
+  - Dining at restaurants (over convenience stores).
+- Shopping: `2-4 times` a week.
+- Health considerations: `42.22%` check the health grade when selecting food.
+- Restaurant choice heavily influenced by: recommendations from **family** and **friends**.
+- Notable sentiment: Some report feeling **lonely** when dining alone.
+- Event selection factors: 
+  - Social activities
+  - Common interests
+  - Topics
+- High interest in new opportunities for **social interactions**.
+
+# Student Interview on Dietary Habits
+
+## Background Research
+Initial investigations on students' dietary habits and preferences.
+
+## Interview Process
+- Total interviews conducted: `15`
+- Privacy and rights of the interviewees were ensured.
+
+## Interview Questions
+
+1. Are you a local or international student?
+2. Do you think you maintain a healthy diet? Why?
+3. Describe your usual eating habits.
+4. How do you source information about nearby dining or shopping?
+5. How often do you buy fruits and vegetables locally?
+6. Do you share your eating habits with friends?
+7. Do you participate in discussions about restaurant reviews?
+8. Are you open to trying new cuisines?
+9. What are your views on dining with friends?
+
+## Key Findings
+
+- `12` students prefer balanced meals focusing on vegetables and proteins.
+- Home cooking is popular, with `11` students frequently cooking.
+- `12` students find dining and shopping locations online.
+- Dining with friends is cherished and seen as a communal activity.
+- `13` students are open to experimenting with new cuisines.
+
+## Participant Demographics
+- Age range: `19-25`
+- Gender: `9 males`, `6 females`
+- All participants were students.
+
+
 # Observations
 
 1.Background.
