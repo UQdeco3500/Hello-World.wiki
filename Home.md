@@ -1,33 +1,34 @@
-Welcome to the Hello-World wiki!
+# Welcome to Hello-World's Wiki! 🚀
+
+Hello there! Thanks for visiting the Wiki of Hello-World. This space is dedicated to providing comprehensive documentation, guidelines, and insights about the project.
 
 Team members: Shuo Zheng, Wenrui Jiang, Boyu Peng, Pinduan Zhou, Wenxin Dong
 
 Team Domain: Better Nutrition Balance
 
-## Design Proposal 
-### Slides
-[HelloWorld_DesignProposal 下午2.24.00.pptx](https://github.com/UQdeco3500/Hello-World/files/12678091/HelloWorld_DesignProposal.2.24.00.pptx)
+## 🌟 Project Overview
 
+H-EATING is a [short description of your project, e.g., "web application designed to..."]. This project was initiated to [purpose or reason for the project, e.g., "improve user experience in..."]. Our main goal is to [main goal of the project].
 
-### Our Feedback on the Design Proposal
-1. We plan to continue to develop the user-making friends feature, which matches users according to the overlap of their frequently used ingredients, in order to make friends. Groups will also be enabled for online communication and recipe sharing. 
-2. Users can create their own dietary interest groups and communicate online or participate in cooking together activities offline. 
-3. A personalized recommendation function is also in the planning, we will enable reminders at restaurants and recommend healthy restaurants based on user's preference, which requires a combination of geographic location and restaurant data.
+## 📘 How to Use This Wiki
 
-## Stand-Up one
+This Wiki is structured to guide both new and existing contributors or users. Here's how you can navigate through:
 
-Introduction: 
+- **Home**: You're here! This page overviews the project and how to use this Wiki.
+- **01 Research**: Delve deep into the research methodologies, findings, and data that shaped our project. In the research part, we conducted academic research, published documents, user interviews, observations and probes.
+- **02 Design Process Overview**: 
+This section provides an in-depth look into our systematic design journey. From the initial stages of understanding the opportunity space, formulating research, and identifying problems, to the iterative phases of data collection, prototyping, user testing, and evaluation. Also, you can find our conference posters, promotional materials, prototype instructions, and a breakdown of each team member's contributions. Dive in to explore the meticulous steps we took to bring our vision to life.
+- **03 Design Proposal**: Our design propositions, mockups, and justifications.
+- **04 Stand-Up One**: Unveiling the foundational steps of our Healthy Eating Nutrition Website – from its core features and initial research methodologies to the promising blueprints of our future plans.
+- **05 Stand-Up Two**:  A deeper dive into our iterative process, highlighting improvements and insights from our second checkpoint.
+- **06 Stand-up Three**: From high-fidelity prototype to a functional website – a journey of insights and transformations captured during our third stand-up.
 
-Our group's project was to create a Healthy Living Nutrition app that provides pairing functionality, social interaction and personalized recommendations to help users improve their eating habits and lifestyle. Groups will also be enabled for online communication and recipe sharing. Users can create their own dietary interest groups and communicate online or participate in cooking together activities offline. Personalized recommendation function is also in the planning, we will enable reminders at restaurants and recommend healthy restaurants based on user preference, which requires a combination of geographic location and restaurant data.
+Feel free to click on the titles in the sidebar to navigate through different sections.
 
-More detailed documentation of the work at the following link:
+## 📝 Feedback
 
-[Stand Up One](https://github.com/UQdeco3500/Hello-World/wiki/Stand%E2%80%90Up-One)
-## Stand-Up Two
+Your feedback is valuable! 
 
-[Stand Up Two](https://github.com/UQdeco3500/Hello-World/wiki/05-Stand%E2%80%90Up-Two)
+---
 
-## Ethical Consideration
-
-1. Data Privacy and Security: User health data and geolocation information should be collected and stored in a way that ensures data privacy and security. The design team should take the necessary steps to protect user data, including enhanced data encryption, secure storage, and access control.
-2. User Right to Know: A clear privacy policy and user agreement should be provided so that users understand the scope and purpose of data use.
+Happy exploring! Remember, the journey of a thousand miles
