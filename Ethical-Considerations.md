@@ -1,6 +1,3 @@
-# Ethical Considerations for Our Project
-
-
 **Discussion:**
 The ethical risks associated with our products include user data privacy issues, dietary differences and taboos in different cultures, the accuracy and reliability of restaurant information provided to users, and user safety issues when engaging in social gatherings. These risks may cause the user's data information to be leaked, the food provided is unacceptable to a type of user, the user is given wrong restaurant information, and the user creates conflicts when socializing. To prevent these risks, we will strengthen our data protection mechanisms, avoid forced social and cultural discrimination in the design of the software, and accurately present the information provided by the restaurant to the user.
 
