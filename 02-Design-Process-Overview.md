@@ -1,9 +1,8 @@
 # Conference poster & Promotional Material
-[Conference Poster]
-![poster](https://github.com/UQdeco3500/Hello-World/assets/143379448/e88853ba-a3d3-4af6-bd9f-5473da52fda1)
-[Promotional Material-Brochure]
-![Brochure](https://github.com/UQdeco3500/Hello-World/assets/143379448/30320a60-6111-4027-b992-6ef828f8193e)
-[Kickstar video](https://github.com/UQdeco3500/Hello-World/assets/143379448/d67a0ef5-5b5b-40f0-9df6-bb220a4d78b6)
+![Conference poster](https://github.com/UQdeco3500/Hello-World/assets/143379448/e88853ba-a3d3-4af6-bd9f-5473da52fda1)
+![Promotional Material-Brochure](https://github.com/UQdeco3500/Hello-World/assets/143379448/30320a60-6111-4027-b992-6ef828f8193e)
+[Kickstar video](https://github.com/UQdeco3500/Hello-World/assets/143379448/d67a0ef5-5b
+
 
 
 
