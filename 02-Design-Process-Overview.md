@@ -5,6 +5,15 @@
 
 # Prototype & Instruction 
 
+High-fi Functional Prototype
+[https://www.figma.com/proto/ylVk1ckAo1ZG243WJYP2B0/DECO3500?page-id=0%3A1&node-id=0-1&starting-point-node-id=310%3A838&scaling=scale-down&show-proto-sidebar=1&mode=design&t=o3mrTxX2tvT48RwJ-1](https://www.figma.com/proto/ylVk1ckAo1ZG243WJYP2B0/DECO3500?page-id=0%3A1&node-id=0-1&starting-point-node-id=310%3A838&scaling=scale-down&show-proto-sidebar=1&mode=design&t=o3mrTxX2tvT48RwJ-1)
+
+Functional Website(Need to register or use the prepared username and password):
+
+[http://8.217.79.137/#/login](http://8.217.79.137/#/login)
+
+For details on how to use the prototype you can refer to the instructions in the README file.
+
 # Summary of Opportunity Space
 For international students, diet is an important issue in their lives. Due to differences in food culture, unfamiliarity with the local area or their own cooking abilities, international students often have irregular eating habits and unhealthy diets.
 Through background investigations and interviews with target users, we learned that many international students have lowered their dietary standards due to lack of information. Moreover, international students are willing to learn about local food through information on the Internet.<br>
