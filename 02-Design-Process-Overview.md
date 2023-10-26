@@ -15,10 +15,49 @@ Functional Website(Need to register or use the prepared username and password):
 For details on how to use the prototype you can refer to the instructions in the README file.
 
 # Summary of Opportunity Space
-For international students, diet is an important issue in their lives. Due to differences in food culture, unfamiliarity with the local area or their own cooking abilities, international students often have irregular eating habits and unhealthy diets.
-Through background investigations and interviews with target users, we learned that many international students have lowered their dietary standards due to lack of information. Moreover, international students are willing to learn about local food through information on the Internet.<br>
-In our initial design, we decided to make a restaurant recommendation website that can provide effective information to international students. This includes the restaurant's popular dishes (as well as related nutritional data such as calories), and recommends different restaurants based on the user's own dietary preferences. We believe this can also enable international students to learn more about food culture and integrate into local life. In addition, we also want to match users with nearby high-quality restaurants through location information sharing. On this basis, we also designed a team matching function to provide users with similar dietary preferences with the function of teaming up for dinner, so that users can exchange more dietary information.<br>
-However, after we conducted user testing and consulted with tutors, we made adjustments to the functional design. The first is that some users are not willing to participate in sharing to any extent, they just want to browse to suitable restaurants on their own. Secondly, for users who value personal privacy, matching recommendations based on dietary preferences and geographical location is also a burden. We finally modified the communication function between users to be similar to posting replies. Users can leave comments under recommended restaurants, and all users can see and reply. In addition, users can also chat and communicate in private channels, such as sharing or consulting some restaurant information. We have also introduced the concept of Activity traces. Posts posted by users will have historical records for easy reference. Comments and replies about the restaurant will also be retained, allowing users to learn more about the restaurant.
+
+## International Students & Dietary Concerns
+
+### Background & Challenges
+- **Significance**: Diet plays a crucial role in the lives of international students.
+- **Obstacles**:
+  - Cultural differences in food.
+  - Unfamiliar local surroundings.
+  - Varied personal cooking skills.
+  - Tendency for irregular and unhealthy eating habits.
+  
+### Research Findings
+- **Dietary Compromise**: Many international students have lowered dietary standards due to information gaps.
+- **Learning Attitude**: Students show eagerness to learn about local food via online sources.
+
+## Initial Design: Restaurant Recommendation Website
+
+### Objectives & Features
+- **Main Goal**: Delivering pertinent information to international students.
+  - Restaurant details, including popular dishes and related nutritional data.
+  - Recommendations based on individual dietary preferences.
+  - Aimed at helping students assimilate local food culture and habits.
+  
+### Additional Features
+- **Location-Based Services**: Match users to nearby quality restaurants.
+- **Team Matching Function**: 
+  - Designed for users with similar dietary preferences to dine together.
+  - Facilitates exchange of dietary information among users.
+
+## Design Adjustments After Testing
+
+### Feedback & Alterations
+- **User Sharing Reluctance**: Some users preferred browsing restaurants independently without sharing data.
+- **Privacy Concerns**: Users were wary of matches based on dietary habits and location due to privacy issues.
+
+### Final Features
+- **Comment & Reply System**: 
+  - Users can comment on recommended restaurants.
+  - Visible to all for viewing and responding.
+- **Private Communication Channels**: Allow for direct chats among users, sharing restaurant details, etc.
+- **Activity Traces Concept**:
+  - Posts by users come with a history log for reference.
+  - Retention of restaurant-related comments and replies, enriching the user experience.
 
 # Process
 ## Research 
@@ -28,10 +67,42 @@ In the first part, we will focus on in-depth research about better nutrition bal
 At this stage, the overall problem of nutritional balance should be broken down into more small problems, such as what may be the main problems faced by young people and how to motivate them to pay attention to dietary nutrition. We need to find a suitable direction for nutritional balance from many specific issues, while also considering the achievability of subsequent design projects. Definition issues can lead to many disagreements among team members, stalling project progress. Therefore, we will hold regular meetings after class to allow all members to express their opinions and ideas. After the discussion, the team members will vote together to decide the specific direction and details of each step of our design. In addition, each of us will also have division of labor tasks, which will be summarized during the meeting after class to ensure our design progress.
 
 ## User data collection
-We will conduct interviews and surveys with target user groups based on previously identified design areas and specific questions to identify and refine user needs for more specific user teams and projects. Collecting user data requires a lot of user resources, which will be one of the difficulties in this stage. It would also be tedious to sort and analyze the large amounts of data collected while ensuring the security and privacy of user data in the process. In addition, the team’s design process needs to evolve as users’ needs for nutritional balance change to continuously innovate and prevent design concepts from becoming outdated.<br>
-Key findings for survey: The 18-25 year olds are the most prominent survey participants and most of them are students. Most of them prefer to cook by themselves or order takeout or go to restaurants rather than choosing convenience stores. This may be because they pay more attention to the quality and taste of food. Most shopped 2-4 times a week, which may reflect the pace and lifestyle of young people. When choosing ingredients or eating out, about 42.22% would pay attention to the health grade of the food. When choosing a restaurant, recommendations from friends and family are the most important factors to consider. Regarding the feeling of loneliness caused by dining alone, a certain percentage of people indicated that they felt this way, which may mean that there is a gap in socialization needs. Participants' choice of social activities, common interests and topics were the most important attraction. A majority of respondents expressed a desire for new socialization opportunities. For a dietary social app, the most desired features for users were dietary socialization and alerts about nearby offline events. Social media has an impact on most people's dietary choices. Overall, this data provides insights into our target audience that can help provide them with more appropriate and targeted services and products.<br>
+# User Data Collection
 
-Key findings for interviews: 12 students have a preference for balanced, home-cooked meals with an emphasis on vegetables and lean proteins. Their dietary habits are diverse, with some giving priority to health. 11 students frequently engage in home cooking. 12 students utilize online platforms, apps, and community recommendations for discovering restaurants and grocery stores. All participants cherish sharing their culinary experiences and perceive dining with friends as a communal and bonding activity. 13 students exhibit openness towards trying new cuisines as a means to immerse themselves in different cultures.
+### Overview
+- **Data Collection Methods**: Interviews, probes and surveys will be conducted based on previously defined design areas and questions.
+- **Challenges**:
+  - Requires significant user resources.
+  - Sorting and analyzing large volumes of data.
+  - Ensuring user data security and privacy.
+- **Evolution of Design Process**: The team's approach will adapt based on changing user needs for nutritional balance to prevent stagnation in design concepts.
+
+### Survey Key Findings
+- **Demographics**: The 18-25 age group, mainly students, was the most prominent in the survey.
+- **Dietary Habits**:
+  - Preference for self-cooking, takeout, or dining in restaurants over convenience stores.
+  - Primary reasons are food quality and taste.
+  - Majority shop 2-4 times a week.
+- **Health Consciousness**: 42.22% pay attention to the health grade of food when shopping or dining out.
+- **Influences in Choosing Restaurants**: Recommendations from friends and family are paramount.
+- **Loneliness from Dining Alone**: A significant percentage feel isolated, indicating a gap in social needs.
+- **Social Activities Preference**: Common interests and topics are the biggest draws.
+- **Desire for Socialization**: Majority express interest in new social opportunities.
+- **App Preferences**: Users want dietary socialization features and alerts for nearby offline events in a dietary social app.
+- **Influence of Social Media**: A significant impact on most participants' dietary choices.
+
+### Interview Key Findings
+- **Dietary Preferences**: 12 students favor balanced meals with a focus on vegetables and lean proteins.
+- **Diverse Dietary Habits**: While some prioritize health, habits vary.
+- **Home Cooking**: 11 out of 12 students engage in frequent home cooking.
+- **Online Platforms Usage**: 12 students use online platforms, apps, and community recommendations for finding dining options and grocery stores.
+- **Social Aspect of Dining**: All participants value sharing their culinary experiences and view dining with peers as a bonding activity.
+- **Cultural Exploration**: 13 students are keen on trying different cuisines to connect with various cultures.
+
+### Probes
+
+![Probe3](https://github.com/UQdeco3500/Hello-World/assets/143379448/5668b4ee-369f-42d7-a1a3-4e2fdfcdb12d)
+![Probe2](https://github.com/UQdeco3500/Hello-World/assets/143379448/414d6da5-11c5-4754-81d9-10909bccb7ed)
 
 ## Prototype
 Prototypes that address nutritional balance issues need to be as close to the design concept as possible. Prototyping is a great way to take a design from abstract to concrete so users can better understand the design the team has come up with to solve Brisbane's traffic problems. However, the challenge at this stage will be “how to integrate the prototype into the design concept?”. Many prototypes will be eliminated and drafts will be continuously screened before the prototype design is finalized. A high-fidelity prototype will be the team's final design outcome. Compared with low-fidelity prototypes, high-fidelity models will better convey the team's design concepts to users through aesthetic design, interactive design, and rich content.
