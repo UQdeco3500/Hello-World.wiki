@@ -8,7 +8,7 @@ Team Domain: Better Nutrition Balance
 
 ## 🌟 Project Overview
 
-H-EATING is a [short description of your project, e.g., "web application designed to..."]. This project was initiated to [purpose or reason for the project, e.g., "improve user experience in..."]. Our main goal is to [main goal of the project].
+H-EATING is a mobile nutrition app designed to provide pairing functionality, social interaction, and personalized advice to promote healthy eating and lifestyles. This project was initiated to help users improve their eating habits and lifestyle through real-time communication, recipe sharing, and community engagement. Our main goal is to enhance user experience by enabling features like dietary interest groups, online and offline communication for cooking events, and personalized restaurant recommendations based on user preferences, geolocation, and restaurant data.
 
 ## 📘 How to Use This Wiki
 
