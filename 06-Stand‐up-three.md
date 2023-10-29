@@ -1,5 +1,10 @@
 # 🛠 Code Implementation
 
+**In the stand up three phase, what we mainly achieved was to deploy the core functionality of the social concept in the high fidelity prototype to the website, and to render the static effect of the recipe website on the other pages.**
+
+**At the same time, we prepared posters, brochures and promotional videos to help us showcase our products during the tradeshow.**
+
+
 ## 🌐 Overview of the Implementation Technology Stack
 
 This project follows the design principle of front-end and back-end separation. Here's a brief overview:
@@ -48,3 +53,14 @@ The system adopts "Polling" to retrieve friend lists, chat history, etc. Here's 
 2. When a user selects a friend for a chat (or by default, the first buddy is selected), the system polls to fetch the message list with the current buddy every second.
 
    ![Chat Image 2](https://github.com/UQdeco3500/Hello-World/assets/143379448/ecba961e-cac0-4cf8-a101-891390e783e5.png)
+
+## Conference Poster and brochures and promotional videos
+
+https://github.com/UQdeco3500/Hello-World/assets/143379448/7ca3f5e2-aff8-487d-9442-7e1c38a730b4
+
+
+![Brochure](https://github.com/UQdeco3500/Hello-World/assets/143379448/cfa104a1-5276-4fc1-9b76-8a927794d125)
+
+![poster](https://github.com/UQdeco3500/Hello-World/assets/143379448/92910327-fd7c-4d9d-969e-a910c945b585)
+
+
