@@ -1,4 +1,10 @@
 # Stand Up Two
+During the Stand Up Two phase, the main tasks we completed were as follows:
+1. :speech_balloon: **User Feedback and In-depth Research:** Based on the feedback from the users in Stand up one on the functionality and design of the medium fidelity prototype, it was found necessary to conduct more in-depth research with the target users. The aim was to understand their real needs better and to gather feedback from different types of users on the existing social features. Hence, we re-engaged with our target users through interviews to explore their inner needs and discover deeper insights.
+
+2. :link: **Organization and Synthesis of Interview Results:** The outcomes of the interviews were organized into an affinity diagram, which helped in synthesizing the insights. Following a series of brainstorming sessions with our team members, it was decided to make some major adjustments to the product's functionality and user flow based on the Stand up one prototype.
+
+3. :computer: **High-Fidelity Design and User Testing:** After completing the high-fidelity design of Stand up two, four target users were identified for user testing. The testing was conducted using the think aloud method, coupled with user interviews to pinpoint areas that could be improved.
 
 ## User Research
 
@@ -22,7 +28,14 @@
   - Social Sharing & Community Interaction: Students' habit of sharing food experiences. Potential for social sharing features & community platforms.
   - Social Dining & Networking: Emphasis on safe social dining. Potential for social dining networks & dining events.
   - Food Exploration & Discovery: Need for reliable recommendations on new foods. Potential for features tailored to user preferences.
-  - **Outputs:** [Interview Results](https://github.com/UQdeco3500/Hello-World/files/12798636/Interview.Results-Wenrui.Jiang.pdf), Persona Images.
+  - ** Interview Outputs:** [Interview Results](https://github.com/UQdeco3500/Hello-World/files/12798636/Interview.Results-Wenrui.Jiang.pdf)
+
+**Based on the outputs, I created three personas:**
+![Persona1 下午3 46 23](https://github.com/UQdeco3500/Hello-World/assets/143379448/3aa0cd2f-fcd5-4192-8f02-08fa01305389)
+![Persona2 下午3 46 23](https://github.com/UQdeco3500/Hello-World/assets/143379448/f023f808-d50f-4a8c-8088-9c5b1ff2d874)
+![Persona3 下午3 46 23](https://github.com/UQdeco3500/Hello-World/assets/143379448/84de53f0-d3ee-4d01-a524-165d9db79b35)
+
+
 
 - **By Boyu Peng:** 
   - Outputs: [Interview Insights & Design Opportunities](https://github.com/UQdeco3500/Hello-World/files/12928623/Interview.insight.design.opportunities.pdf).
