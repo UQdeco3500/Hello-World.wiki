@@ -44,6 +44,11 @@ During the Stand Up Two phase, the main tasks we completed were as follows:
 
 - **By Shuo Zheng:** Organized interview feedback and updated iterations. 
   - **Output:** [Feedback Image](https://github.com/UQdeco3500/Hello-World/assets/143434118/283c787d-4bfd-4fee-9eaa-029bec2fd7d4).
+<img width="654" alt="截屏2023-10-30 上午10 00 07" src="https://github.com/UQdeco3500/Hello-World/assets/143379448/88024626-fa74-4cc3-857a-e22596d2e6ba">
+<img width="503" alt="截屏2023-10-30 上午10 00 17" src="https://github.com/UQdeco3500/Hello-World/assets/143379448/d66f3962-b0a7-4d0c-be0d-79d9d4e0d451">
+<img width="436" alt="截屏2023-10-30 上午10 00 25" src="https://github.com/UQdeco3500/Hello-World/assets/143379448/c3a7a4d5-7ca9-437e-b6db-451abf7b77ed">
+<img width="445" alt="截屏2023-10-30 上午10 00 33" src="https://github.com/UQdeco3500/Hello-World/assets/143379448/71e89a05-70e6-4e11-baab-4bf1a02774be">
+<img width="583" alt="截屏2023-10-30 上午10 00 42" src="https://github.com/UQdeco3500/Hello-World/assets/143379448/436f8591-161d-4999-b343-1ae8d5d12e02">
 
 ## Update Prototype
 
