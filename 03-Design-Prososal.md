@@ -1,3 +1,6 @@
+
+**Based on the research and after brainstorming with the team members, and connecting with the social and mobile concept, we make the following proposal about the project.**
+
 # Proposal Slides
 https://docs.google.com/presentation/d/19PF0YKcmplRt3Ouk9D7qDODOvsaowJ55/edit?usp=drive_link&ouid=114096202470275325421&rtpof=true&sd=true
 
