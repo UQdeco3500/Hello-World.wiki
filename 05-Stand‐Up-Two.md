@@ -52,6 +52,44 @@ During the Stand Up Two phase, the main tasks we completed were as follows:
 
 ## Update Prototype
 
+### Core Features of the Prototype:
+1. **User Registration & Sign In**: :bust_in_silhouette:
+   - Users can access the system through a simple registration and sign-in process. After that, they can chat with their friend, join the community and initiate the events online.
+   
+2. **Homepage Navigation**: :compass:
+   - Provides daily recommendations, a message notification area, and social interaction features for viewing and interacting.
+   
+3. **Community & Activities**:
+   - Users can browse communities, engage in chats, and view or participate in community activities.
+   
+4. **Activity Booking**: :calendar:
+   - Users can book interesting activities online and view detailed information about the activities.
+   
+5. **Exploration & Search**: :mag:
+   - Users can explore nearby restaurants based on location and search for specific healthy restaurants.
+   
+6. **Initiate Potluck**: :plate_with_cutlery:
+   - Users can plan offline gatherings, choose suitable times and favorite dishes.
+   
+7. **Profile & Settings**: :gear:
+   - Users can view and modify their profiles, browse collections, and customize privacy and personalization settings, to change the Permissions of chatting or joining friends.
+   
+### Core Features related to Social and Mobile Concepts:
+**Social**
+1. :speech_balloon:
+   - Users can view the latest posts from friends and communities, including the number of likes.
+   - Users can reply to messages, follow other users, interact with friends and community members, and participate in community activities and discussions.
+   
+**Mobile**
+1. :laptop:
+   - The prototype considers mobile access, optimizing mobile experience through streamlined navigation and a smooth user interface.
+   - Location services and real-time recommendations allow users to easily explore nearby restaurants and activities on mobile devices.
+   
+### Personalized Recommendations:
+1. :star:
+   - Provides daily and healthy restaurant recommendations based on the user's real time location and preferences, achieving a level of personalized service.
+
+
 ### 🌐 Community Part
 ![Community Update](https://github.com/UQdeco3500/Hello-World/assets/143434118/79a262c7-b326-4f8f-8e30-aab8314278c6)
 
